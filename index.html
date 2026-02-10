@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cool Website</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden; /* Scrollbar hatane ke liye */
+        }
+
+        /* Background Image Setup */
+        .bg-image {
+            background-image: url('https://worrying-indigo-rtyrta1m9o.edgeone.app/IMG_20260206_090920_360.jpg');
+            height: 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* Common Button Style */
+        .btn {
+            padding: 15px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+
+        /* Button 1 Color (Blueish) */
+        .btn-join {
+            background: linear-gradient(45deg, #0088cc, #00aaff);
+            /* Slide from left animation */
+            animation: slideInLeft 1.5s ease-out forwards, clickMotion 1s infinite 1.5s;
+        }
+
+        /* Button 2 Color (Greenish/Orange) */
+        .btn-chat {
+            background: linear-gradient(45deg, #ff4b2b, #ff416c);
+            /* Slide from right animation */
+            animation: slideInRight 1.5s ease-out forwards, clickMotion 1s infinite 1.5s;
+        }
+
+        /* Animations */
+
+        /* Left side se slide hone ke liye */
+        @keyframes slideInLeft {
+            0% { transform: translateX(-100vw); opacity: 0; }
+            100% { transform: translateX(0); opacity: 1; }
+        }
+
+        /* Right side se slide hone ke liye */
+        @keyframes slideInRight {
+            0% { transform: translateX(100vw); opacity: 0; }
+            100% { transform: translateX(0); opacity: 1; }
+        }
+
+        /* Clicking (Pulse) Motion */
+        @keyframes clickMotion {
+            0% { transform: scale(1); }
+            50% { transform: scale(0.9); }
+            100% { transform: scale(1); }
+        }
+
+        /* Hover effect */
+        .btn:hover {
+            filter: brightness(1.1);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-image">
+        <a href="https://t.me/+YdbI62oiq0M1Y2Nl" target="_blank" class="btn btn-join">Join Now</a>
+
+        <a href="https://www.effectivegatecpm.com/ybh3jtc9w?key=d2d0de24d378fcbb8c8ec854f6450563" target="_blank" class="btn btn-chat">Chat with me</a>
+    </div>
+
+</body>
+</html>
